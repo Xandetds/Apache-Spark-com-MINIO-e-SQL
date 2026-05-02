@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+spark-warehouse/
+derby.log
+metastore_db/
+.ipynb_checkpoints/
+uv.lock
+.env
+*.egg-info/
+dist/
+site/
+jars/
+.claude

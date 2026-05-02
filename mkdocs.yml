@@ -1,0 +1,14 @@
+site_name: Pipeline Streaming de Música
+site_description: Pipeline de Engenharia de Dados com Spark, Delta Lake, MinIO e MongoDB
+theme:
+  name: material
+  language: pt
+
+nav:
+  - Início: index.md
+  - Arquitetura: arquitetura.md
+  - Notebooks:
+      - "00 - Setup MongoDB": notebooks/00_setup.md
+      - "01 - Extração": notebooks/01_extracao.md
+      - "02 - Camada Bronze": notebooks/02_bronze.md
+      - "03 - Operações DML": notebooks/03_dml.md

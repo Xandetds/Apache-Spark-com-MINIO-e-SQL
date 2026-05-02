@@ -1,0 +1,25 @@
+[project]
+name = "spark-minio-mongodb-streaming"
+version = "0.1.0"
+description = "Pipeline de Engenharia de Dados com Apache Spark, Delta Lake, MinIO e MongoDB — tema: streaming de música"
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark==3.5.3",
+    "delta-spark==3.2.0",
+    "boto3>=1.34.0",
+    "pymongo>=4.7.0",
+    "faker>=25.0.0",
+    "jupyterlab>=4.2.5",
+    "pandas>=2.2.0",
+    "ipykernel>=6.29.0",
+    "python-dotenv>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "mkdocs>=1.6.0",
+    "mkdocs-material>=9.5.0",
+]
+
+[tool.uv]
+package = false
