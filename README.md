@@ -2,6 +2,8 @@
 
 Projeto desenvolvido para o curso de Engenharia de Dados com Spark e Delta Lake, lendo os dados de um banco MongoDB e carregando no MinIO.
 
+**📖 [Documentação completa](https://xandetds.github.io/Apache-Spark-com-MINIO-e-SQL/)**
+
 1. **Extração** de coleções de um banco MongoDB 7.0
 2. **Carga** no MinIO (Object Storage compatível com S3) no formato JSON
 3. **Conversão** para formato Delta Lake
@@ -152,6 +154,7 @@ Apache-Spark-com-MINIO-e-SQL/
 
 ## Links e Referências
 
+- **[Documentação MkDocs](https://xandetds.github.io/Apache-Spark-com-MINIO-e-SQL/)** — Guia completo do projeto
 - [Delta Lake - Releases](https://docs.delta.io/latest/releases.html)
 - [Delta Spark - Maven Repository](https://mvnrepository.com/artifact/io.delta/delta-spark)
 - [MinIO - Documentação](https://min.io/docs/minio/linux/index.html)
